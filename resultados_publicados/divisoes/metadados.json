@@ -1,0 +1,112 @@
+{
+  "formato": 1,
+  "protocolo": {
+    "semente": 42,
+    "grupo": "igualdade exata de todas as entradas; alvo excluido",
+    "reserva_teste": {
+      "metodo": "StratifiedGroupKFold",
+      "n_splits": 5,
+      "shuffle": true,
+      "particao_escolhida": 1,
+      "criterio": "primeira particao, fixada antes de qualquer modelagem"
+    },
+    "validacao_no_treino": {
+      "metodo": "StratifiedGroupKFold",
+      "n_splits": 3,
+      "shuffle": true
+    },
+    "indices": "posicoes a partir de zero, na ordem original das linhas",
+    "dobra_validacao": "0 no teste; 1, 2 ou 3 no treino"
+  },
+  "versoes": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1"
+  },
+  "gerador_sha256": "7fb8cd50796c162d987d1878953f861618b8976dccd8286ed06032d2d6fb11f3",
+  "bases": {
+    "cdc": {
+      "arquivo": "data/raw/cdc_diabetes.arff",
+      "arquivo_sha256": "5161772f9b06c0aaa3b35d135aff4713724bd2b142ae7e0e6d6452e9545085f9",
+      "observacoes": 253680,
+      "perfis": 227908,
+      "entradas": [
+        "HighBP",
+        "HighChol",
+        "CholCheck",
+        "BMI",
+        "Smoker",
+        "Stroke",
+        "HeartDiseaseorAttack",
+        "PhysActivity",
+        "Fruits",
+        "Veggies",
+        "HvyAlcoholConsump",
+        "AnyHealthcare",
+        "NoDocbcCost",
+        "GenHlth",
+        "MentHlth",
+        "PhysHlth",
+        "DiffWalk",
+        "Sex",
+        "Age",
+        "Education",
+        "Income"
+      ],
+      "tipos": {
+        "HighBP": "float64",
+        "HighChol": "float64",
+        "CholCheck": "float64",
+        "BMI": "float64",
+        "Smoker": "float64",
+        "Stroke": "float64",
+        "HeartDiseaseorAttack": "float64",
+        "PhysActivity": "float64",
+        "Fruits": "float64",
+        "Veggies": "float64",
+        "HvyAlcoholConsump": "float64",
+        "AnyHealthcare": "float64",
+        "NoDocbcCost": "float64",
+        "GenHlth": "float64",
+        "MentHlth": "float64",
+        "PhysHlth": "float64",
+        "DiffWalk": "float64",
+        "Sex": "float64",
+        "Age": "float64",
+        "Education": "float64",
+        "Income": "float64",
+        "Diabetes_binary": "int64"
+      },
+      "alvo": "Diabetes_binary",
+      "classe_positiva": 1
+    },
+    "cedulas": {
+      "arquivo": "data/raw/BankNote_Authentication.csv",
+      "arquivo_sha256": "0787e50299c198e919276660edf98dd5dcb94951ad81435b3ab61afb666936c9",
+      "observacoes": 1372,
+      "perfis": 1348,
+      "entradas": [
+        "variance",
+        "skewness",
+        "curtosis",
+        "entropy"
+      ],
+      "tipos": {
+        "variance": "float64",
+        "skewness": "float64",
+        "curtosis": "float64",
+        "entropy": "float64",
+        "class": "int64"
+      },
+      "alvo": "class",
+      "classe_positiva": 1
+    }
+  },
+  "artefatos_sha256": {
+    "cdc_indices.csv": "94f5da9c1bd5c2be97b81f7d6d9a7543a9347de00c468aca2fecd3f448f1260f",
+    "cedulas_indices.csv": "34baddaa7be0827485d4a8b977a7bd536e9796684d8def270601add59e9d78e4",
+    "resumo.csv": "4ae4ec16cdb4a88b5b6288d3ecfff3c36bab75bf145c2e1bbcbd2c0163175e5e"
+  }
+}

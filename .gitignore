@@ -1,0 +1,33 @@
+# Ambientes e configurações locais.
+/.*
+!/.gitignore
+!/.python-version
+__pycache__/
+*.py[cod]
+*.log
+
+# Material local fora da entrega.
+/*.md
+!/README.md
+/estudo/
+/projeto2/
+
+# Dados, modelos e saídas de novas execuções.
+/data/raw/
+/results/
+*.joblib
+*.zip
+
+# Relatório e arquivos intermediários, mantidos separadamente.
+/report/
+*.tex
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.run.xml
+*.synctex.gz
+*.toc

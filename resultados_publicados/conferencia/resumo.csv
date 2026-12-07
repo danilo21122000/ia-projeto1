@@ -1,0 +1,3 @@
+base,linhas,entradas,linhas_identicas_excedentes_xy,linhas_em_repeticoes_xy,perfis_distintos_x,perfis_repetidos_x,perfis_x_com_rotulos_diferentes,linhas_em_perfis_com_rotulos_diferentes,ausentes,infinitos,finitos_fora_regra
+cdc,253680,21,24206,35575,227908,12228,1566,5218,0,0,0
+cedulas,1372,4,24,35,1348,11,0,0,0,0,0

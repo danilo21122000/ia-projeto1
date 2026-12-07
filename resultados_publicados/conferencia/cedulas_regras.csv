@@ -1,0 +1,6 @@
+variavel,regra,ausentes,infinitos,finitos_fora_regra,minimo_finito,maximo_finito
+variance,real finito; sem limites adicionais adotados,0,0,0,-7.0421,6.8248
+skewness,real finito; sem limites adicionais adotados,0,0,0,-13.7731,12.9516
+curtosis,real finito; sem limites adicionais adotados,0,0,0,-5.2861,17.9274
+entropy,real finito; sem limites adicionais adotados,0,0,0,-8.5482,2.4495
+class,0 ou 1,0,0,0,0.0,1.0

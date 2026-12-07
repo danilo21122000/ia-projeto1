@@ -1,0 +1,23 @@
+variavel,regra,ausentes,infinitos,finitos_fora_regra,minimo_finito,maximo_finito
+HighBP,0 ou 1,0,0,0,0.0,1.0
+HighChol,0 ou 1,0,0,0,0.0,1.0
+CholCheck,0 ou 1,0,0,0,0.0,1.0
+BMI,inteiro positivo; sem limite superior adotado,0,0,0,12.0,98.0
+Smoker,0 ou 1,0,0,0,0.0,1.0
+Stroke,0 ou 1,0,0,0,0.0,1.0
+HeartDiseaseorAttack,0 ou 1,0,0,0,0.0,1.0
+PhysActivity,0 ou 1,0,0,0,0.0,1.0
+Fruits,0 ou 1,0,0,0,0.0,1.0
+Veggies,0 ou 1,0,0,0,0.0,1.0
+HvyAlcoholConsump,0 ou 1,0,0,0,0.0,1.0
+AnyHealthcare,0 ou 1,0,0,0,0.0,1.0
+NoDocbcCost,0 ou 1,0,0,0,0.0,1.0
+GenHlth,inteiro de 1 a 5,0,0,0,1.0,5.0
+MentHlth,inteiro de 0 a 30,0,0,0,0.0,30.0
+PhysHlth,inteiro de 0 a 30,0,0,0,0.0,30.0
+DiffWalk,0 ou 1,0,0,0,0.0,1.0
+Sex,0 ou 1,0,0,0,0.0,1.0
+Age,inteiro de 1 a 13,0,0,0,1.0,13.0
+Education,inteiro de 1 a 6,0,0,0,1.0,6.0
+Income,inteiro de 1 a 8,0,0,0,1.0,8.0
+Diabetes_binary,0 ou 1,0,0,0,0.0,1.0
